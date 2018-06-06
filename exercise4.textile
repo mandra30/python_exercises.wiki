@@ -1,0 +1,26 @@
+Note: The pause() in class A raises an exception. It is implemented in Class D and Class E 
+Expected result
+
+go A go!
+stop A stop!
+go A go!
+go B go!
+stop A stop!
+go A go!
+go C go!
+stop A stop!
+stop C stop!
+go A go!
+go C go!
+go B go!
+go D go!
+stop A stop!
+stop C stop!
+stop D stop!
+wait D wait!
+go A go!
+go C go!
+go B go!
+stop A stop!
+stop C stop!
+Not Implemented
